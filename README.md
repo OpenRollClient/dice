@@ -6,6 +6,10 @@ Parse, evaluate, and format dice notation in JavaScript or TypeScript. Each roll
 owns its modifier, macro, and value-resolver registrations. The package has no
 runtime dependencies.
 
+## Visual assets
+
+The [Dice asset pack](https://github.com/OpenRollClient/orc-content-package-dice) tracks upcoming skins and materials. You can use notation and throw simulation without the pack. Browse the [ORC content catalog](https://github.com/OpenRollClient/orc-content) for related projects.
+
 ## Roll notation
 
 ```js
