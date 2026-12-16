@@ -43,6 +43,8 @@ string or a repeat batch. Register dice modifier hooks through
 
 ## Optional throw simulation
 
+[Try the interactive physics guide](https://openrollclient.github.io/orc-dice-physics-wasm/) or [run the variable-count Node example](https://github.com/OpenRollClient/orc-dice-physics-wasm#choose-a-count).
+
 `@openrollclient/dice/physics` exposes die geometry and the deterministic throw
 solver. Simulate the initial bodies to get playback frames and their landed face
 indices. Use `bindDiceSymbols` to assign an already rolled value to a landed face.
