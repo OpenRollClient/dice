@@ -1,0 +1,28 @@
+{
+  "name": "@openrollclient/dice",
+  "version": "0.1.0",
+  "description": "Dice notation, deterministic roll processing, and optional 3D throw physics",
+  "files": [
+    "dist",
+    "wasm/dice-physics.wasm",
+    "examples"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./physics": {
+      "types": "./dist/spatial.d.ts",
+      "browser": "./dist/spatial.js",
+      "node": "./dist/spatial-node.mjs",
+      "import": "./dist/spatial.js"
+    },
+    "./physics.wasm": "./wasm/dice-physics.wasm"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": "github:OpenRollClient/dice"
+}

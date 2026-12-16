@@ -1,0 +1,11 @@
+export { detectNotations } from './detector.js';
+export * from './flags.js';
+export { applyBuiltinPostRollModifier, DiceMiddlewareRegistry } from './middleware.js';
+export { normalizeInput, normalizeNotation } from './normalizer.js';
+export { parseNotation } from './parser.js';
+export { preflightDiceValues } from './preflight.js';
+export { DiceReferences } from './references.js';
+export { DiceRoller } from './roller.js';
+export { expandRollShorthand } from './shorthand.js';
+export { tokenizeNotation } from './tokenizer.js';
+export { transformText } from './transformer.js';
