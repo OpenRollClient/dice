@@ -1,6 +1,6 @@
 {
   "name": "@openrollclient/dice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Dice notation, deterministic roll processing, and optional 3D throw physics",
   "files": [
     "dist",

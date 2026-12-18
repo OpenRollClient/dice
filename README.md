@@ -61,5 +61,5 @@ From this repository run `node examples/throw.mjs` with Node.js 22.17 or newer. 
 
 ## Release archive
 
-[Download the built npm archive](https://github.com/OpenRollClient/dice/releases/tag/v0.1.0). Install the downloaded file with `npm install ./openrollclient-dice-0.1.0.tgz`.
+[Download the built npm archive](https://github.com/OpenRollClient/dice/releases/tag/v0.1.1). Install the downloaded file with `npm install ./openrollclient-dice-0.1.1.tgz`.
 
