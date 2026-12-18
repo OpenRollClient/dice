@@ -1,6 +1,6 @@
 # OpenRollClient Dice
 
-`npm install @openrollclient/dice`
+`bun add @openrollclient/dice`
 
 Parse, evaluate, and format dice notation in JavaScript or TypeScript. Each roller
 owns its modifier, macro, and value-resolver registrations. The package has no
@@ -43,23 +43,23 @@ string or a repeat batch. Register dice modifier hooks through
 
 ## Optional throw simulation
 
-[Try the interactive physics guide](https://openrollclient.github.io/orc-dice-physics-wasm/) or [run the variable-count Node example](https://github.com/OpenRollClient/orc-dice-physics-wasm#choose-a-count).
+[Try the interactive physics guide](https://openrollclient.github.io/orc-dice-physics-wasm/) or [run the variable-count Bun example](https://github.com/OpenRollClient/orc-dice-physics-wasm#choose-a-count).
 
 `@openrollclient/dice/physics` exposes die geometry and the deterministic throw
 solver. Simulate the initial bodies to get playback frames and their landed face
 indices. Use `bindDiceSymbols` to assign an already rolled value to a landed face.
 The solver and geometry have no renderer dependency.
 
-Node and Bun load the packaged WASM on the first solve. In a browser, fetch
+Bun loads the packaged WASM on the first solve. In a browser, fetch
 `@openrollclient/dice/physics.wasm` as a bundler asset and pass its bytes to
 `initializeDicePhysics` before solving. `simulatePackedDiceThrow` returns
 position and quaternion samples as owned buffers for worker transfer. 
 
 ## Run the example
 
-From this repository run `node examples/throw.mjs` with Node.js 22.17 or newer. The compiled WASM is included.
+From this repository run `bun run examples/throw.mjs` with Bun. The compiled WASM is included.
 
 ## Release archive
 
-[Download the built npm archive](https://github.com/OpenRollClient/dice/releases/tag/v0.1.1). Install the downloaded file with `npm install ./openrollclient-dice-0.1.1.tgz`.
+[Download the built package archive](https://github.com/OpenRollClient/dice/releases/tag/v0.1.1). Install the downloaded file with `bun add ./openrollclient-dice-0.1.1.tgz`.
 
